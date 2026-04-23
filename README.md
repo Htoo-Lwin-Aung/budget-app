@@ -31,10 +31,3 @@ This project simulates a real fintech dashboard with analytics and live transact
 ![alt text](image.png)
 
 ---
-
-## ⚙️ Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/budget-dashboard.git
-cd budget-dashboard
-pip install -r requirements.txt
